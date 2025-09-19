@@ -1,0 +1,389 @@
+section{
+    width: 100%;
+    height: 850px;
+    background-image: url("Rectangle\ 1.jpg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+}
+.logo{
+    font-family: Oswald;
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+
+
+}
+.menu{
+    display: flex;
+
+
+
+}
+.menu > li{
+    margin: 0 20px;
+    list-style: none;
+}
+.menu > li > a{
+    text-decoration: none;
+    color: white;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+
+}
+.Эверест{
+      font-family: Oswald;
+  font-weight: 600;
+  font-size: 98px;
+  line-height: 100%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  color: white;
+  text-align: center;
+  padding-top: 205px;
+
+}
+.tugma1{
+    width: 170px;
+    height: 45px;
+    display: block;
+    margin: auto;
+    margin-top: 30px;
+}
+.p1{
+    font-family: Oswald;
+font-weight: 600;
+font-size: 52px;
+line-height: 114.99999999999999%;
+letter-spacing: 0%;
+vertical-align: middle;
+
+}
+.p2{
+    font-family: Roboto;
+font-weight: 400;
+font-size: 18px;
+line-height: 150%;
+letter-spacing: 0%;
+vertical-align: middle;
+width: 400px;
+}
+.lac{
+    margin-top: 70px;
+}
+.p3{
+    font-family: Oswald;
+font-weight: 600;
+font-size: 52px;
+line-height: 114.99999999999999%;
+letter-spacing: 0%;
+vertical-align: middle;
+text-align: center;
+padding-top: 100px;
+}
+.uch{
+    height: 326px;
+    /* margin-right: 10px; */
+}
+.img{
+    margin-top: 200px;
+    height: 757px;
+    background-image: url("Rectangle\ 9.jpg");
+    background-size: 100%;
+    background-repeat: no-repeat;
+
+}
+.p4{
+    text-align: center;
+    font-family: Oswald;
+font-weight: 600;
+font-size: 52px;
+line-height: 114.99999999999999%;
+letter-spacing: 0%;
+vertical-align: middle;
+color: white;
+padding-top: 100px;
+
+}
+.p5{
+   
+    font-family: Roboto;
+font-weight: 400;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: 0%;
+text-align: center;
+vertical-align: middle;
+color: white;
+width:243px;
+text-align: center;
+margin: auto;
+
+}
+.co{
+    width:1000px ;
+    height: 40px;
+    /* border: 1px solid black; */
+    margin-left: 300px;
+    margin-top: 30px;
+}
+.menu2{
+   display: flex;
+        
+}
+.menu2 > li{
+    margin: 0 50px;
+    list-style: none;
+}
+.menu2 > li > a{
+    text-decoration: none;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 100%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    color: white;
+}
+.qora{
+      width: 400px;
+  height: 128px;
+  opacity: 1;
+  top: 3121px;
+  left: 98px;
+background: #061B28;
+border: 1px solid #061B28;
+
+}
+.p6{
+    width: 104;
+height: 10;
+opacity: 1;
+top: 3151px;
+left: 128px;
+color:  #7E8386;
+padding-left: 30px;
+padding-top: 30px;
+
+}
+.p7{
+    color:#FCFCFC ;
+    font-family: Roboto;
+font-weight: 400;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: 0%;
+vertical-align: middle;
+width: 300px;
+padding-left: 30px;
+}
+.c2{
+    margin-left: 340px;
+
+}
+.qora2{
+    color: black;
+   
+    border: 1px solid black;
+     border-left: 0;
+    border-right: 0;
+    border-top: 0px;
+       width: 400px;
+  height: 128px;
+  opacity: 1;
+  top: 3121px;
+  left: 98px;
+}
+.p72{
+    color: black;
+    width: 320px;
+    
+
+
+}
+.btt{
+      width: 400px;
+  height: 50px;
+  top: 3791px;
+  left: 98px;
+  opacity: 1;
+  margin-top: 30px;
+
+
+}
+.p9{
+    padding-left: 1px;
+}
+.p10{
+   color: #061B28;
+     font-family: Roboto;
+  font-weight: 700;
+  font-size: 22px;
+  line-height: 140%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+  width: 600px;
+
+}
+.p11{
+      width: 690px;
+  height: 312px;
+  top: 3529px;
+  left: 568px;
+  opacity: 1;
+
+}
+.pastkiqismi{
+  height: 750px;
+  top: 3982px;
+  opacity: 1;
+  background: #061B28;
+
+
+}
+.pastkiqismirasmi{
+    background-image: url("Rectangle\ 13.jpg");
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.b1{
+      width: 495px;
+  height: 107px;
+  top: 4062px;
+  left: 98px;
+  opacity: 1;
+  color: white;
+  padding-top: 100px;
+  padding-left: 25px;
+
+}
+.b2{
+       font-family: Roboto;
+   font-weight: 400;
+   font-size: 18px;
+   line-height: 150%;
+   letter-spacing: 0%;
+   vertical-align: middle;
+   color: white;
+   padding-top: 100px;
+   width: 431px;
+   padding-left: 25px;
+
+}
+.in{
+    width: 600px;
+background-color: #061B28;
+border-left: 0;
+border-right: 0;
+border-top: 0;
+margin-left: 25px;
+margin-top: 10px;
+}
+.btt2{
+      width: 600px;
+  height: 50px;
+  top: 4487px;
+  left: 98px;
+  opacity: 1;
+  margin-left: 25px;
+  margin-top: 50px;
+}
+.b3{
+    color: white;
+        width: 450px;
+    height: 30;
+    top: 4562px;
+    left: 98px;
+    opacity: 1;
+    padding-left: 25px;
+    padding-top: 15px;
+    font-size: 15px;
+    
+}
+.map-iframe{
+       width: 600px;
+   height: 457px;
+   top: 4812px;
+   opacity: 1;
+
+}
+.b4{
+    padding-left: -20px;
+}
+.b5{
+     width: 355px;
+ height: 46px;
+ top: 4952px;
+ left: 768px;
+ opacity: 1;
+
+}
+.rr{
+    margin-right: 20px;
+}
+.ht{
+    
+  height: 121px;
+  top: 5409px;
+  opacity: 1;
+  background-color: #061B28;
+  
+
+}
+.b6{
+    color: white;
+    font-family: Roboto;
+
+    vertical-align: middle;
+    padding-top: 43px;
+    padding-left: 100px;
+         font-family: Roboto;
+  font-weight: 400;
+  font-size: 12px;
+  line-height: 150%;
+  letter-spacing: 0%;
+  vertical-align: middle;
+
+
+}
+.b7{
+    color: white;
+    text-align: center;
+    margin-top: -50px;
+
+}
+.b8{
+    color: #FCFCFC;
+    text-align: end;
+    margin-top: -40px;
+    font-family: Roboto;
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 150%;
+    letter-spacing: 0%;
+    vertical-align: middle;
+    padding-right: 100px;
+
+}
+.raqam{
+    color: white;
+   margin-left: 150px;
+   margin-top: 5px;
+
+  
+}
+.raqam2{
+    margin-left: 320px;
+    margin-top: -80px;
+}
+.raqam3{
+    margin-top: -80px;
+    margin-left: 20px;
+}
